@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الحيوانات الأليفة</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">موقع حيوانات أليفة</p>
+        <h1>اختر حيوانك المفضل وابدأ رحلة العناية</h1>
+        <p>
+          استكشف معلومات ممتعة عن الكلاب والقطط والأرانب والطيور، مع صور
+          أنيقة ومناسبة لكل نوع.
+        </p>
+        <a class="btn" href="pages/dog.html" id="exploreBtn">ابدأ الاستكشاف</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=900&q=80" alt="مجموعة من الحيوانات الأليفة" />
+    </header>
+
+    <script>
+      const exploreBtn = document.getElementById("exploreBtn");
+      const petPages = ["pages/dog.html", "pages/cat.html", "pages/rabbit.html", "pages/parrot.html"];
+
+      if (exploreBtn) {
+        exploreBtn.addEventListener("click", function (event) {
+          event.preventDefault();
+          const randomPage = petPages[Math.floor(Math.random() * petPages.length)];
+          window.location.href = randomPage;
+        });
+      }
+    </script>
+
+    <main class="cards">
+      <a class="card" href="pages/dog.html">
+        <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=800&q=80" alt="كلب" />
+        <h2>الكلب</h2>
+        <p>صديق وفية، نشيط، ومحب للمرح.</p>
+      </a>
+      <a class="card" href="pages/cat.html">
+        <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=800&q=80" alt="قط" />
+        <h2>القط</h2>
+        <p>لطيف، مستقل، ويحب الهدوء واللعب.</p>
+      </a>
+      <a class="card" href="pages/rabbit.html">
+        <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=800&q=80" alt="أرنب" />
+        <h2>الأرنب</h2>
+        <p>رقيق، سريع، ويحتاج إلى مساحة واهتمام.</p>
+      </a>
+      <a class="card" href="pages/parrot.html">
+        <img src="https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&w=800&q=80" alt="ببغاء" />
+        <h2>الببغاء</h2>
+        <p>ذكي، مرح، ومليء بالأصوات الملونة.</p>
+      </a>
+    </main>
+  </body>
+</html>
